@@ -1,0 +1,10 @@
+{
+  "name": "Pa Gerrys Mart",
+  "short_name": "GerrysMart",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2c3e50",
+  "description": "Point of Sale PWA for Pa Gerrys Mart",
+  "icons": []
+}
